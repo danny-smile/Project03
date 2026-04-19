@@ -1,0 +1,239 @@
+/* Project Information I used forthis website uses food assistance information sourced from 
+the official Philadelphia government website:
+https://www.phila.gov/food/
+
+All images used in this project are externally sourced and are used for illustrative purposes
+to enhance the visual appeal of the page. They are not owned by me, but are publicly available on the internet. */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+
+.skip-link {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #ffffff;
+    color: #000;
+    padding: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    z-index: 1000;
+}
+
+.skip-link:hover {
+    background: #ffd166;
+    color: #000;
+    text-decoration: none;
+}
+
+.site-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    background: #ffffff;
+    border-bottom: 2px solid #f1e4d7;
+}
+
+.name {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #b35c75;
+    margin-bottom: 10px;
+}
+
+.navbar-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+}
+
+.navbar-links a {
+    text-decoration: none;
+    color: #4a6fa5;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.navbar-links a:hover{ 
+    border: 2px solid #4a6fa5;
+    border-radius: 6px; 
+    text-decoration: none; 
+}
+
+.hero {
+    height: 400px;
+    background: linear-gradient(135deg,
+            hsl(345, 82%, 81%),
+            #f4e1a4,
+            #a7f2b0,
+            #a1c2f5);
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.hero-content {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 1.5rem;
+    color: #2d2d2d;
+}
+
+.hero p {
+    font-size: 1rem;
+    color: #2d2d2d;
+    margin-top: 15px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #ffd166;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.button:hover {
+    background: #ffb347;
+    color: #000;
+}
+
+#text, #agencies, #mission {
+    background: #ffffff;
+    border: 2px solid #f1e4d7;
+    border-radius: 12px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.section {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+th {
+    background: #f1e4d7;
+    color: #1b1b1b;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:nth-child(even) {
+    background: #fff7f0;
+}
+
+td img {
+    width: 120px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+td a {
+    color: #4a6fa5;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+td a:hover {
+    text-decoration: underline;
+}
+
+p a {
+    color: #4a6fa5;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #ffffff;
+    border-top: 2px solid #f1e4d7;
+}
+
+footer a {
+    color: #4a6fa5;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: #000;
+}
+
+@media screen and (max-width: 700px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .navbar-links {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+@media screen and (min-width: 1000px) {
+    .hero {
+        padding: 60px;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+    .hero p {
+        font-size: 1.25rem;
+    }
+
+    .navbar-links {
+        gap: 40px;
+    }
+}
